@@ -1,0 +1,6 @@
+package-as: Harderdrives-WowMail
+
+ignore:
+  - scripts
+  - build
+  - README.md

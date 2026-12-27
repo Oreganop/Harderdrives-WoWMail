@@ -1,0 +1,23 @@
+## Interface: 120107, 120105, 50504, 38001, 20506, 11508, 11509
+## Title: Harderdrives: WoW Mail
+## Notes: Use the mailbox as deep storage: route items to storage alts by category, pull matching attachments soonest-expiring first, and browse your inbox like a bag.
+## Author: Oreganop
+## Version: 0.1.0
+## SavedVariables: HarderdrivesWowMailDB
+## OptionalDeps: Syndicator
+## IconTexture: Interface\Icons\INV_Letter_15
+## AddonCompartmentFunc: HarderdrivesWowMail_OnAddonCompartmentClick
+## Category-enUS: Mail
+
+src/Core.lua
+src/Search.lua
+src/Rules.lua
+src/Inbox.lua
+src/Taker.lua
+src/Ledger.lua
+src/Send.lua
+src/UI/Widgets.lua
+src/UI/InboxWindow.lua
+src/UI/SendPanel.lua
+src/UI/RulesEditor.lua
+src/Slash.lua
